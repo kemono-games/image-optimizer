@@ -1,4 +1,4 @@
-FROM node:24.22.1-alpine AS base
+FROM node:24.23.0-alpine AS base
 ENV SHARP_FORCE_GLOBAL_LIBVIPS=1
 WORKDIR /app
 
